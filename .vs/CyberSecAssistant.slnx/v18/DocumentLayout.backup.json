@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|c:\\users\\student\\source\\repos\\cybersecassistant\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|c:\\users\\student\\source\\repos\\cybersecassistant\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\startupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:startupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\chatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:chatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\mainapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B8D0C-69D4-404C-8585-04921DD0FA79}|CyberSecAssistant.csproj|solutionrelative:mainapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:36:13.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:59:50.45Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:00:59.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\ChatService.cs",
+              "RelativeDocumentMoniker": "ChatService.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\ChatService.cs",
+              "RelativeToolTip": "ChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:33:55.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainApp.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainApp.cs",
+              "RelativeDocumentMoniker": "MainApp.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\MainApp.cs",
+              "RelativeToolTip": "MainApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:32:36.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-11T10:22:51.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatBot.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\ChatBot.cs",
+              "RelativeDocumentMoniker": "ChatBot.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\ChatBot.cs",
+              "RelativeToolTip": "ChatBot.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:06:08.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StartupService.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\StartupService.cs",
+              "RelativeDocumentMoniker": "StartupService.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\CyberSecAssistant\\StartupService.cs",
+              "RelativeToolTip": "StartupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:33:19.062Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

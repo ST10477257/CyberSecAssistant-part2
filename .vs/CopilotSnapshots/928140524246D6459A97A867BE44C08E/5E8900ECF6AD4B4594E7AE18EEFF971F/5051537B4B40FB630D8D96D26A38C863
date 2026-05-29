@@ -1,0 +1,60 @@
+﻿using System;
+using System.IO;
+using System.Media;
+
+namespace CyberSecAssistant
+{
+    public class StartupService
+    {
+        public StartupService()
+        {
+            PlayAudio();
+            ShowLogo();
+        }
+
+        private void PlayAudio()
+        {
+            try
+            {
+                string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "greeting.wav");
+
+                if (File.Exists(path))
+                {
+                    SoundPlayer player = new SoundPlayer(path);
+                    player.PlaySync();
+                }
+                else
+                {
+                    Console.WriteLine("⚠️ greeting.wav not found.");
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Sound error: " + ex.Message);
+            }
+        }
+
+        private void ShowLogo()
+        {
+            Console.ForegroundColor = ConsoleColor.Red;
+
+            Console.WriteLine(@"
+   ██████╗██╗  ██╗ █████╗ ████████╗██████╗  ██████╗ ██████╗ 
+  ██╔════╝██║  ██║██╔══██╗╚══██╔══╝██╔══██╗██╔═══██╗██╔══██╗
+  ██║     ███████║███████║   ██║   ██████╔╝██║   ██║██████╔╝
+  ██║     ██╔══██║██╔══██║   ██║   ██╔══██╗██║   ██║██╔══██╗
+  ╚██████╗██║  ██║██║  ██║   ██║   ██████╔╝╚██████╔╝██║  ██║
+   ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═════╝  ╚═════╝ ╚═╝  ╚═╝
+
+        💀 CYBER CHATBOT 💀
+");
+
+            Console.ForegroundColor = ConsoleColor.DarkGray;
+            Console.WriteLine("   >> Initializing security protocols...");
+            Console.WriteLine("   >> Loading cyber awareness system...");
+            Console.WriteLine("   >> System ready.\n");
+
+            Console.ResetColor();
+        }
+    }
+}

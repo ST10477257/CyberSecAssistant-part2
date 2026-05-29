@@ -1,0 +1,11 @@
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\CyberSecAssistant\bin\Debug\CyberSecAssistant.exe.config
+C:\Users\Student\source\repos\CyberSecAssistant\bin\Debug\CyberSecAssistant.exe
+C:\Users\Student\source\repos\CyberSecAssistant\bin\Debug\CyberSecAssistant.pdb
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.exe
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.pdb
+C:\Users\Student\source\repos\CyberSecAssistant\bin\Debug\greeting.wav
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.MainForm.resources
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\CyberSecAssistant\obj\Debug\CyberSecAssistant.Properties.Resources.resources
